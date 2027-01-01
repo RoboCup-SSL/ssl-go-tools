@@ -8,7 +8,7 @@ jobs:
   test_go:
     resource_class: medium
     docker:
-      - image: cimg/go:1.27.3@sha256:21bc418e37dd1b5a0019dac909ed2cf08fd09f7ca5823256dd1a497741cc8a4f
+      - image: cimg/go:1.27.5@sha256:567eb7c44040a809b7e9bea832d147ae89c15d864ea8ef17584a6258a2084890
     steps:
       - checkout
       - attach_workspace:
@@ -23,7 +23,7 @@ jobs:
   build_go:
     resource_class: large
     docker:
-      - image: cimg/go:1.27.3@sha256:21bc418e37dd1b5a0019dac909ed2cf08fd09f7ca5823256dd1a497741cc8a4f
+      - image: cimg/go:1.27.5@sha256:567eb7c44040a809b7e9bea832d147ae89c15d864ea8ef17584a6258a2084890
     steps:
       - checkout
       - attach_workspace:
@@ -48,7 +48,7 @@ jobs:
   publish_gh:
     resource_class: small
     docker:
-      - image: cimg/go:1.27.3@sha256:21bc418e37dd1b5a0019dac909ed2cf08fd09f7ca5823256dd1a497741cc8a4f
+      - image: cimg/go:1.27.5@sha256:567eb7c44040a809b7e9bea832d147ae89c15d864ea8ef17584a6258a2084890
     steps:
       - attach_workspace:
           at: .
