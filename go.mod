@@ -2,7 +2,7 @@ module github.com/RoboCup-SSL/ssl-go-tools
 
 go 1.26.0
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	github.com/libp2p/go-reuseport v0.4.0
